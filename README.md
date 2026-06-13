@@ -257,8 +257,6 @@ Ensure the backend is running and the frontend proxy in `vite.config.js` matches
 
 ## 📄 License
 
-MIT License — Free for personal and commercial use.
-
 ---
 
 **Built with:** React · FastAPI · OpenCV · EasyOCR · SVG
